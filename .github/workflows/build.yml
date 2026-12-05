@@ -19,11 +19,11 @@ jobs:
           node-version: 22.x
 
       - name: Run install
-        uses: borales/actions-yarn@v5
+        uses: borales/actions-yarn@v6
         with:
           cmd: install # will run `yarn install` command
 
       - name: Build production bundle
-        uses: borales/actions-yarn@v5
+        uses: borales/actions-yarn@v6
         with:
           cmd: build # will run `yarn build` command
